@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#121238"/>
+      <stop offset="65%" stop-color="#221c4c"/>
+      <stop offset="100%" stop-color="#33204d"/>
+    </linearGradient>
+    <radialGradient id="magic" cx="50%" cy="52%" r="42%">
+      <stop offset="0%" stop-color="#fde68a" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#f59e0b" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#sky)"/>
+  <circle cx="320" cy="185" r="150" fill="url(#magic)"/>
+  <!-- Swirling golden stardust -->
+  <path d="M320 215 Q260 155 310 105 T360 55" stroke="#fde68a" stroke-width="3" stroke-dasharray="4 9" fill="none" opacity="0.85"/>
+  <path d="M320 215 Q390 150 345 95" stroke="#fef3c7" stroke-width="2.5" stroke-dasharray="3 8" fill="none" opacity="0.75"/>
+  <g fill="#fef08a">
+    <circle cx="255" cy="128" r="4"/><circle cx="385" cy="118" r="4.5"/><circle cx="315" cy="76" r="5"/>
+    <circle cx="220" cy="95" r="2.8"/><circle cx="430" cy="160" r="3"/><circle cx="205" cy="175" r="2.5"/>
+  </g>
+  <!-- Magical Santa Gift Box -->
+  <rect x="242" y="210" width="156" height="106" rx="12" fill="#dc2626"/>
+  <rect x="306" y="210" width="28" height="106" fill="#f5b942"/>
+  <rect x="242" y="252" width="156" height="22" fill="#f5b942"/>
+  <!-- Slightly tilted open lid -->
+  <g transform="rotate(-11 242 210)">
+    <rect x="232" y="182" width="176" height="30" rx="8" fill="#ef4444"/>
+    <rect x="306" y="182" width="28" height="30" fill="#fde68a"/>
+  </g>
+</svg>

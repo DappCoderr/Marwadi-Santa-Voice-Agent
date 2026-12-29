@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1033"/>
+      <stop offset="55%" stop-color="#1c2559"/>
+      <stop offset="100%" stop-color="#2e235c"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="46%" r="36%">
+      <stop offset="0%" stop-color="#fde68a" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#fde68a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#sky)"/>
+  <circle cx="320" cy="165" r="135" fill="url(#halo)"/>
+  <!-- Glowing Crescent Moon Cradle -->
+  <path d="M352 96 A74 74 0 1 0 366 230 A58 58 0 1 1 352 96 Z" fill="#fde68a"/>
+  <!-- Twinkling Stars -->
+  <g fill="#fef3c7">
+    <circle cx="95" cy="65" r="3"/><circle cx="165" cy="120" r="2.2"/><circle cx="215" cy="58" r="2.8"/>
+    <circle cx="445" cy="74" r="3"/><circle cx="515" cy="125" r="2.5"/><circle cx="565" cy="62" r="2.2"/>
+    <circle cx="485" cy="205" r="2.8"/><circle cx="135" cy="215" r="2.5"/>
+  </g>
+  <!-- Hanging star -->
+  <line x1="358" y1="112" x2="358" y2="164" stroke="#fde68a" stroke-width="1.5" opacity="0.7"/>
+  <polygon points="358,158 362,168 373,168 364,174 367,185 358,179 349,185 352,174 343,168 354,168" fill="#fef08a"/>
+  <!-- Fluffy Twilight Clouds -->
+  <g fill="#cbd5f5" opacity="0.35">
+    <circle cx="120" cy="300" r="54"/><circle cx="185" cy="292" r="64"/><circle cx="265" cy="308" r="56"/>
+    <circle cx="385" cy="302" r="62"/><circle cx="470" cy="292" r="68"/><circle cx="550" cy="305" r="58"/>
+  </g>
+</svg>

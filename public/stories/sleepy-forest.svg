@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#071324"/>
+      <stop offset="65%" stop-color="#112b3c"/>
+      <stop offset="100%" stop-color="#1a434b"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#sky)"/>
+  <circle cx="110" cy="76" r="28" fill="#fef3c7" opacity="0.9"/>
+  <circle cx="122" cy="70" r="24" fill="#09182b"/>
+  <!-- Forest silhouettes -->
+  <g fill="#0c2630">
+    <polygon points="40,320 95,125 150,320"/><polygon points="120,320 175,150 230,320"/>
+    <polygon points="410,320 470,130 530,320"/><polygon points="505,320 560,155 615,320"/>
+  </g>
+  <!-- Branch & Sleepy Owl -->
+  <path d="M210 218 Q320 202 435 224" stroke="#4a2c1d" stroke-width="14" stroke-linecap="round" fill="none"/>
+  <ellipse cx="320" cy="182" rx="34" ry="42" fill="#8b5a3c"/>
+  <ellipse cx="320" cy="192" rx="22" ry="26" fill="#e6ccb2"/>
+  <!-- Closed sleepy owl eyes -->
+  <path d="M302 174 Q309 180 316 174" stroke="#2d1a10" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M324 174 Q331 180 338 174" stroke="#2d1a10" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <polygon points="316,180 324,180 320,188" fill="#f59e0b"/>
+  <!-- Glowing golden fireflies -->
+  <g fill="#fde68a">
+    <circle cx="195" cy="170" r="4"/><circle cx="195" cy="170" r="11" opacity="0.25"/>
+    <circle cx="255" cy="130" r="3.5"/><circle cx="255" cy="130" r="10" opacity="0.25"/>
+    <circle cx="405" cy="155" r="4.5"/><circle cx="405" cy="155" r="12" opacity="0.25"/>
+    <circle cx="455" cy="245" r="3.5"/><circle cx="455" cy="245" r="10" opacity="0.25"/>
+    <circle cx="215" cy="265" r="4"/><circle cx="215" cy="265" r="11" opacity="0.25"/>
+  </g>
+  <path d="M0 308 Q320 278 640 308 L640 360 L0 360 Z" fill="#0f3438"/>
+</svg>

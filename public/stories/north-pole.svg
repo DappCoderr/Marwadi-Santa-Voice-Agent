@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b1332"/>
+      <stop offset="65%" stop-color="#19285a"/>
+      <stop offset="100%" stop-color="#273a75"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="62%" r="45%">
+      <stop offset="0%" stop-color="#f7c45f" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#f7c45f" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#sky)"/>
+  <circle cx="515" cy="72" r="32" fill="#fef3c7" opacity="0.92"/>
+  <circle cx="527" cy="65" r="28" fill="#101b42"/>
+  <g fill="#fef3c7" opacity="0.85">
+    <circle cx="80" cy="54" r="2.2"/><circle cx="150" cy="36" r="1.8"/><circle cx="235" cy="68" r="2.5"/>
+    <circle cx="320" cy="42" r="2"/><circle cx="405" cy="60" r="2.4"/><circle cx="580" cy="110" r="2"/>
+  </g>
+  <rect width="640" height="360" fill="url(#glow)"/>
+  <path d="M0 285 Q160 245 320 278 T640 268 L640 360 L0 360 Z" fill="#e6eefc" opacity="0.95"/>
+  <path d="M0 310 Q210 275 420 308 T640 295 L640 360 L0 360 Z" fill="#f8fafc"/>
+  <!-- Pine trees -->
+  <g fill="#163b3c">
+    <polygon points="75,275 105,195 135,275"/><polygon points="120,280 146,215 172,280"/>
+    <polygon points="480,276 512,192 544,276"/><polygon points="535,280 562,218 589,280"/>
+  </g>
+  <!-- Cozy North Pole Cottage -->
+  <rect x="230" y="195" width="180" height="92" rx="8" fill="#5c2a29"/>
+  <polygon points="210,202 320,126 430,202" fill="#b91c1c"/>
+  <path d="M210,202 L320,126 L430,202" stroke="#f8fafc" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <rect x="362" y="138" width="22" height="44" rx="3" fill="#7f1d1d"/>
+  <circle cx="375" cy="122" r="9" fill="#e2e8f0" opacity="0.55"/>
+  <circle cx="386" cy="106" r="12" fill="#e2e8f0" opacity="0.4"/>
+  <!-- Glowing windows & door -->
+  <rect x="252" y="218" width="38" height="34" rx="5" fill="#fde68a"/>
+  <rect x="350" y="218" width="38" height="34" rx="5" fill="#fde68a"/>
+  <rect x="303" y="230" width="34" height="57" rx="16" fill="#92400e"/>
+  <circle cx="328" cy="260" r="3" fill="#fde68a"/>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#09102b"/>
+      <stop offset="65%" stop-color="#182657"/>
+      <stop offset="100%" stop-color="#293d7a"/>
+    </linearGradient>
+    <radialGradient id="moonGlow" cx="50%" cy="42%" r="36%">
+      <stop offset="0%" stop-color="#fef3c7" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#f5b942" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#f5b942" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#sky)"/>
+  <circle cx="320" cy="150" r="130" fill="url(#moonGlow)"/>
+  <circle cx="320" cy="150" r="68" fill="#fef3c7"/>
+  <!-- Twinkling stars -->
+  <g fill="#fde68a" opacity="0.9">
+    <circle cx="72" cy="60" r="2.5"/><circle cx="145" cy="95" r="2"/><circle cx="215" cy="45" r="2.2"/>
+    <circle cx="440" cy="52" r="2.5"/><circle cx="520" cy="88" r="2"/><circle cx="575" cy="54" r="2.6"/>
+  </g>
+  <!-- Sleigh & Reindeer silhouette flying across the moon -->
+  <g fill="#1e1b4b">
+    <path d="M225 162 C238 176 268 178 286 168 L296 148 L244 148 Z"/>
+    <path d="M218 176 Q256 186 298 174" stroke="#1e1b4b" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <circle cx="262" cy="140" r="10"/>
+    <ellipse cx="348" cy="152" rx="16" ry="9"/>
+    <circle cx="364" cy="140" r="6"/>
+    <ellipse cx="398" cy="146" rx="16" ry="9"/>
+    <circle cx="414" cy="134" r="6"/>
+  </g>
+  <!-- Rudolph's glowing nose -->
+  <circle cx="422" cy="134" r="4.5" fill="#ef4444"/>
+  <circle cx="422" cy="134" r="11" fill="#ef4444" opacity="0.35"/>
+  <!-- Stardust trail -->
+  <path d="M90 198 Q165 186 226 168" stroke="#fde68a" stroke-width="3" stroke-dasharray="4 8" fill="none" opacity="0.8"/>
+  <!-- Snowy hills below -->
+  <path d="M0 296 Q180 260 360 292 T640 280 L640 360 L0 360 Z" fill="#dbeafe" opacity="0.9"/>
+  <path d="M0 320 Q220 290 450 320 T640 310 L640 360 L0 360 Z" fill="#f8fafc"/>
+</svg>

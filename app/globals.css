@@ -1,0 +1,349 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Cozy Midnight North Pole theme — always warm, starry, and bedtime-friendly. */
+:root {
+  color-scheme: dark;
+
+  /* Deep starry midnight winter sky */
+  --background:       228 48% 7%;
+  --surface:          228 40% 11%;
+  --surface-elevated: 228 34% 16%;
+
+  /* Semantic surface aliases */
+  --card:               228 40% 11%;
+  --card-foreground:    38 65% 96%;
+  --popover:            228 36% 14%;
+  --popover-foreground: 38 65% 96%;
+  --muted:              228 28% 17%;
+
+  /* Borders / inputs */
+  --border:           228 26% 24%;
+  --input:            228 26% 24%;
+
+  /* Foreground — soft snow cream */
+  --foreground:       38 65% 96%;
+  --muted-foreground: 225 22% 72%;
+
+  /* Brand — warm candlelight gold */
+  --primary:            41 95% 62%;
+  --primary-foreground: 228 48% 9%;
+
+  /* Secondary — midnight pine */
+  --secondary:            228 30% 18%;
+  --secondary-foreground: 38 65% 96%;
+
+  /* Accent — festive Santa crimson */
+  --accent:            356 78% 55%;
+  --accent-foreground: 38 65% 98%;
+
+  /* Destructive — gentle warm berry red */
+  --destructive:            356 74% 58%;
+  --destructive-foreground: 0 0% 100%;
+
+  /* Focus ring */
+  --ring: 41 95% 62%;
+
+  /* Radius base */
+  --radius: 0.75rem;
+
+  /* Charts */
+  --chart-1: 41 95% 62%;
+  --chart-2: 356 78% 55%;
+  --chart-3: 158 52% 48%;
+  --chart-4: 215 70% 62%;
+  --chart-5: 280 55% 68%;
+
+  /* Sidebar */
+  --sidebar-background:         228 40% 11%;
+  --sidebar-foreground:         38 65% 96%;
+  --sidebar-primary:            41 95% 62%;
+  --sidebar-primary-foreground: 228 48% 9%;
+  --sidebar-accent:             228 30% 18%;
+  --sidebar-accent-foreground:  38 65% 96%;
+  --sidebar-border:             228 26% 24%;
+  --sidebar-ring:               41 95% 62%;
+
+  /* AgentVisualizer: warm hearth gold -> coral glow -> festive crimson */
+  --viz-stop-1: 41 98% 64%;
+  --viz-stop-2: 18 94% 64%;
+  --viz-stop-3: 352 82% 62%;
+
+  /* Friendly rounded storybook font stacks (offline-safe) */
+  --font-display: ui-rounded, 'SF Pro Rounded', 'Hiragino Maru Gothic ProN', 'Segoe UI', system-ui, sans-serif;
+  --font-sans: ui-rounded, 'SF Pro Rounded', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: hsl(var(--foreground));
+  background-color: hsl(var(--background));
+  background-image:
+    radial-gradient(ellipse 85% 55% at 50% -15%, rgba(45, 76, 168, 0.44), transparent 68%),
+    radial-gradient(ellipse 55% 45% at 12% 85%, rgba(200, 30, 50, 0.22), transparent 62%),
+    radial-gradient(ellipse 55% 45% at 88% 85%, rgba(245, 158, 11, 0.18), transparent 62%),
+    radial-gradient(rgba(251, 191, 36, 0.06) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 100% 100%, 28px 28px;
+}
+
+/* Subtle Rajasthani Bandhani / Jaali decorative surface accents */
+.rajasthani-jaali {
+  background-image:
+    radial-gradient(circle at 2px 2px, rgba(251, 191, 36, 0.11) 1.2px, transparent 0),
+    radial-gradient(circle at 14px 14px, rgba(249, 115, 22, 0.08) 1px, transparent 0);
+  background-size: 28px 28px;
+}
+
+.rajasthani-toran-strip {
+  height: 10px;
+  background-image: repeating-linear-gradient(
+    90deg,
+    #b91c1c 0px,
+    #b91c1c 18px,
+    #f59e0b 18px,
+    #f59e0b 24px,
+    #ea580c 24px,
+    #ea580c 42px,
+    #fcd34d 42px,
+    #fcd34d 48px,
+    #0f766e 48px,
+    #0f766e 64px,
+    #fcd34d 64px,
+    #fcd34d 70px
+  );
+  opacity: 0.9;
+}
+
+.jharokha-frame {
+  border-radius: 50% 50% 18px 18px / 36% 36% 18px 18px;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+/* --- Entry & competition-grade storybook animations --- */
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: fade-up 380ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes aurora-drift {
+  0%, 100% {
+    transform: translate3d(-4%, 0, 0) scale(1);
+    opacity: 0.42;
+  }
+  50% {
+    transform: translate3d(4%, 3%, 0) scale(1.08);
+    opacity: 0.65;
+  }
+}
+
+@keyframes snowfall {
+  0% {
+    transform: translate3d(0, -10vh, 0) rotate(0deg);
+    opacity: 0;
+  }
+  12% {
+    opacity: var(--flake-opacity, 0.55);
+  }
+  88% {
+    opacity: var(--flake-opacity, 0.55);
+  }
+  100% {
+    transform: translate3d(var(--flake-drift, 24px), 110vh, 0) rotate(180deg);
+    opacity: 0;
+  }
+}
+
+@keyframes twinkle {
+  0%, 100% {
+    opacity: 0.25;
+    transform: scale(0.8);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.25);
+  }
+}
+
+@keyframes santa-breathe {
+  0%, 100% {
+    transform: scale(1);
+    box-shadow: 0 0 28px rgba(245, 185, 66, 0.35), 0 0 60px rgba(217, 56, 58, 0.2);
+  }
+  50% {
+    transform: scale(1.04);
+    box-shadow: 0 0 46px rgba(245, 185, 66, 0.6), 0 0 90px rgba(217, 56, 58, 0.35);
+  }
+}
+
+@keyframes shimmer-sweep {
+  0% {
+    transform: translateX(-120%);
+  }
+  100% {
+    transform: translateX(220%);
+  }
+}
+
+@keyframes gentle-float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+.animate-aurora {
+  animation: aurora-drift 14s ease-in-out infinite;
+}
+
+.animate-snowfall {
+  animation: snowfall var(--flake-duration, 16s) linear infinite;
+  animation-delay: var(--flake-delay, 0s);
+}
+
+.animate-twinkle {
+  animation: twinkle var(--star-duration, 4s) ease-in-out infinite;
+  animation-delay: var(--star-delay, 0s);
+}
+
+.animate-santa-speaking {
+  animation: santa-breathe 2.1s ease-in-out infinite;
+}
+
+.animate-float {
+  animation: gentle-float 4.2s ease-in-out infinite;
+}
+
+.btn-shimmer {
+  position: relative;
+  overflow: hidden;
+}
+.btn-shimmer::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  width: 45%;
+  background: linear-gradient(
+    110deg,
+    transparent 0%,
+    rgba(255, 248, 220, 0.35) 50%,
+    transparent 100%
+  );
+  transform: translateX(-120%);
+  animation: shimmer-sweep 3.2s ease-in-out infinite;
+  pointer-events: none;
+}
+
+.gold-text-gradient {
+  background: linear-gradient(135deg, #fff7d6 0%, #fcd34d 48%, #f59e0b 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-aurora,
+  .animate-snowfall,
+  .animate-twinkle,
+  .animate-santa-speaking,
+  .animate-float,
+  .btn-shimmer::after {
+    animation: none;
+  }
+}
+
+/* Custom sleek dark-gold scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(245, 185, 66, 0.22);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(245, 185, 66, 0.45);
+}
+
+/* --- MicButtonWithVisualizer: force a true circle --- */
+.conversation-mic-host {
+  flex-shrink: 0;
+}
+.conversation-mic-host > button {
+  aspect-ratio: 1 / 1;
+  width: 3rem;
+  height: 3rem;
+  min-width: 3rem;
+  min-height: 3rem;
+  max-width: 3rem;
+  max-height: 3rem;
+  border-radius: 9999px;
+  padding: 0;
+  box-sizing: border-box;
+  overflow: visible;
+}
+@media (min-width: 640px) {
+  .conversation-mic-host > button {
+    width: 3.5rem;
+    height: 3.5rem;
+    min-width: 3.5rem;
+    min-height: 3.5rem;
+    max-width: 3.5rem;
+    max-height: 3.5rem;
+  }
+}
+
+/* Thinking-level step slider (native range, 4 stops). */
+.step-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 1.25rem;
+  background: transparent;
+  cursor: pointer;
+  border-radius: var(--radius);
+}
+.step-slider:disabled { cursor: not-allowed; opacity: 0.5; }
+.step-slider:focus-visible { outline: none; box-shadow: 0 0 0 2px #131b34, 0 0 0 4px hsl(var(--ring)); }
+.step-slider::-webkit-slider-runnable-track {
+  height: 6px;
+  border-radius: 9999px;
+  background: linear-gradient(to right, hsl(var(--primary)) var(--slider-fill, 0%), #2c375e var(--slider-fill, 0%));
+}
+.step-slider::-moz-range-track { height: 6px; border-radius: 9999px; background: #2c375e; }
+.step-slider::-moz-range-progress { height: 6px; border-radius: 9999px; background: hsl(var(--primary)); }
+.step-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 1.25rem;
+  width: 1.25rem;
+  margin-top: -7px;
+  border-radius: 9999px;
+  border: 2px solid hsl(var(--primary));
+  background: #131b34;
+}
+.step-slider::-moz-range-thumb {
+  height: 1.25rem;
+  width: 1.25rem;
+  border-radius: 9999px;
+  border: 2px solid hsl(var(--primary));
+  background: #131b34;
+}
